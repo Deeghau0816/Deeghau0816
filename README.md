@@ -413,15 +413,9 @@ Web application covering restaurant categories, menu management, reservations an
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deeghau0816&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
 **🔥 GitHub Streak**
 
 <img src="https://streak-stats.demolab.com?user=Deeghau0816&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-**📈 Contribution Graph**
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Deeghau0816&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%" />
 
 **👾 Pac-Man Contribution Graph**
 
